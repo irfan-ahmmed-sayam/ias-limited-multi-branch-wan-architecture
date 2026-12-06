@@ -43,7 +43,7 @@ Cisco Packet Tracer, VLAN, Trunking, DHCP, NAT/PAT, BGP, OSPF, GRE, SSH, ACL
 ## How to Open
 1. Install Cisco Packet Tracer.
 2. Download the `.pkt` file.
-3. Open it in Packet Tracer.
+3. Open it in Packet Tracer. [If you don't have a Packet Tracer license, turn off your internet connection first. Then open Packet Tracer. Once it opens, turn your internet connection back on. It will automatically bypass the license verification.]
 
 ## Video
 [Watch on YouTube](https://youtu.be/Xi3_XvCKv7E)
