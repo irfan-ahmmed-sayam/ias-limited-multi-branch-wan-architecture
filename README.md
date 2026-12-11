@@ -49,4 +49,4 @@ Cisco Packet Tracer, VLAN, Trunking, DHCP, NAT/PAT, BGP, OSPF, GRE, SSH, ACL
 [Watch on YouTube](https://youtu.be/Xi3_XvCKv7E)
 
 ## Author
-[Irfan Ahmmed Sayam] | [https://www.linkedin.com/in/irfan-ahmmed-sayam-67325a439/]
+[Irfan Ahmmed Sayam] | [https://www.linkedin.com/in/irfan-ahmmed-sayam]
